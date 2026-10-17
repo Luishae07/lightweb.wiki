@@ -21,6 +21,7 @@ page "Hello"
 | [State and data](State-and-data) | values, loading data, inputs, loops and conditions |
 | [Actions](Actions) | what buttons do |
 | [Expressions](Expressions) | the small language inside `{braces}` |
+| [Example code](Example-code) | complete pages to copy: counter, blog, guestbook, search and more |
 | [Components and themes](Components-and-themes) | names for colours, reusable pieces, shared files |
 | [Crawler fields](Crawler-fields) | `document_description_crawl` and friends |
 | [lwserve](lwserve) | run your own site, and `-bore` |
