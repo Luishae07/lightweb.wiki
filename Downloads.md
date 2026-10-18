@@ -21,3 +21,7 @@ The browser shows a card at the top of the page with a **Download** button. Clic
 - The file can be up to **32 MB**. Several `download_hosted_file` lines offer several files.
 - Files that look like programs or installers (`.exe` `.msi` `.bat` `.sh` `.app` `.dmg` `.pkg` `.jar` `.apk` and similar) show a warning and need a **second click**.
 - In the terminal browser the button is a numbered entry; the file is saved to `~/Downloads`, and program-like files need the same number typed twice.
+
+## Try it
+
+Open `sfadocs.nerd/downloadtest.sf` in the Light.web browser. It offers a plain text file and a harmless file named `thing.exe`, so you can see the button, the saving and the warning.
