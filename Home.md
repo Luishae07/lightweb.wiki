@@ -24,6 +24,7 @@ page "Hello"
 | [Example code](Example-code) | complete pages to copy: counter, blog, guestbook, search and more |
 | [Components and themes](Components-and-themes) | names for colours, reusable pieces, shared files |
 | [Crawler fields](Crawler-fields) | `document_description_crawl` and friends |
+| [Downloads](Downloads) | `download_hosted_file`: offer a file for download |
 | [lwserve](lwserve) | run your own site, and `-bore` |
 | [Troubleshooting](Troubleshooting) | error codes and common problems |
 | [Limits](Limits) | what is safe, and what is not built yet |

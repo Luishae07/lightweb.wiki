@@ -10,6 +10,7 @@
 - [Components and themes](Components-and-themes)
 - [Example code](Example-code)
 - [Crawler fields](Crawler-fields)
+- [Downloads](Downloads)
 
 **Running a site**
 
